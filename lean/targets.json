@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-033321-B8E1-TaoHallMontgomeryBoundForEqualLengthSubsetProducts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9efcb3389c46de19710c3a4339fa9ad9b35991d345048f2f7e2ff334b275902b",
+      "source": {
+        "revision": "3f367ad722f7d3883385f09ec41e3ccb12b3c5ca",
+        "path": "README.md",
+        "sha256": "a226ca2438f811be61b3e0d2f2367805398aee4ec86d8f7659abccdf7c983a53",
+        "authors": [
+          "Terence Tao"
+        ],
+        "locator": "Post 4061, second paragraph, referring to the upper bound in the first paragraph and the exact constant in post 1223.",
+        "prior_credit": "Paul Erdős records the subset-product definition of property P in his 1980 survey. Terence Tao gives the exact constant in post 1223 and conjectures the upper bound for distinct factors in post 4061. Andrew Granville and K. Soundararajan give the mean-value bound for real completely multiplicative functions of absolute value at most one. Shisheng Li proves a uniform positive proportional loss for the broader class of sets with property P and restates Tao’s conjecture."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let the Hall–Montgomery constant be\n\n$$c=1-\\log(1+\\sqrt{e})+2\\int_{1}^{\\sqrt{e}}\\frac{\\log t}{t+1}\\,\\mathrm{d}t.$$\n\nFor every real $\\varepsilon>0$, there is an integer $N_0\\ge 1$ such that for every integer $N\\ge N_0$ and every set $A\\subseteq\\{1,\\ldots,N\\}$ with property $P$, we have\n\n$$|A|\\le (1-c+\\varepsilon)N.$$",
+          "title": "Tao’s Hall–Montgomery upper bound conjecture for sets whose equal subset products have equal lengths",
+          "value": "Specifies the conjectured sharp coefficient and makes the cutoff uniform over all admissible sets."
+        },
+        "zh": {
+          "statement": "设霍尔–蒙哥马利常数为\n\n$$c=1-\\log(1+\\sqrt{e})+2\\int_{1}^{\\sqrt{e}}\\frac{\\log t}{t+1}\\,\\mathrm{d}t.$$\n\n对每个实数 $\\varepsilon>0$，都存在整数 $N_0\\ge 1$，使得对每个整数 $N\\ge N_0$ 和每个具有性质 $P$ 的集合 $A\\subseteq\\{1,\\ldots,N\\}$，都有\n\n$$|A|\\le (1-c+\\varepsilon)N.$$",
+          "title": "陶哲轩关于子集等积必等长集合的霍尔–蒙哥马利上界猜想",
+          "value": "明确这个猜想的精确上界系数，并要求对所有符合条件的集合采用统一的区间端点门槛。"
+        }
+      }
+    }
+  }
 }
